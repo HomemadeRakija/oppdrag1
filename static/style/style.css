@@ -7,8 +7,17 @@ header {
 }
 .nav {
     display: flex;
-    background-color: aquamarine;
+    background-color: rgb(124, 56, 79);
     justify-content: space-around;
      height: auto;
      width: 600px;
+}
+body{
+    background-color: rgb(199, 109, 139);
+}
+a {
+    color: white;
+}
+.her{
+    color: black;
 }
