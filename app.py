@@ -1,4 +1,4 @@
-from flask import Flask, render_template 
+from flask import Flask, render_template, request
 
 app = Flask(__name__)
 
@@ -10,8 +10,14 @@ def index():
 def omoss():
     return render_template("omoss.html")
 
-@app.route("/bestill")
+@app.route("/bestill", methods=["POST", "GET"])
 def bestill():
+    if request.method == "POST":
+        navn = request.form["navn"]
+        folk = request.form["folk"]
+
+
+
     return render_template("bestill.html")
 
 @app.route("/priser")

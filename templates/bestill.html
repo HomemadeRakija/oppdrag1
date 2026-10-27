@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style/style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Kafe Prijatelj</h1>
+        <div class="nav"> 
+            <a class="her" href="{{url_for('index')}}">Hjem</a> 
+            <a href="{{url_for('omoss')}}">Om Oss</a>
+            <a href="{{url_for('bestill')}}">Bestill</a>
+            <a href="{{url_for('priser')}}">Priser</a>
+        </div>
+    </header>
+    
+
+    <section class="bestilling">
+    <form method="POST">
+        <h2>Bestill</h2>
+        <label for="navn">
+              Navn:
+        </label>
+        <input type="text", name="navn">
+        <br>
+        <label for="folk">Antall Folk:</label>
+        <input type="text", name="folk">
+        <input type="submit", value="submit">
+    </form>
+    </section>
+</body>
+</html>

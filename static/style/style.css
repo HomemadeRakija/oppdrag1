@@ -9,8 +9,10 @@ header {
     display: flex;
     background-color: rgb(124, 56, 79);
     justify-content: space-around;
+    align-items: center;
      height: auto;
      width: 600px;
+     height: 50px;
 }
 body{
     background-color: rgb(199, 109, 139);
@@ -20,4 +22,29 @@ a {
 }
 .her{
     color: black;
+}
+.home1{
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    min-height: 300px;
+    margin: 0 auto;
+}
+.home1::before{
+    content: "";
+    position: absolute;
+    inset: -5px;
+    background-image: url("../images/kfe.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: blur(4px);
+}
+.home1 p{
+    position: relative;
+}
+p {
+    color: white;
 }
