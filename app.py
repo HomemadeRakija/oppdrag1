@@ -15,14 +15,14 @@ def bestill():
     if request.method == "POST":
         navn = request.form["navn"]
         folk = request.form["folk"]
-
-
-
+        return render_template("svar.html", navn = navn, folk = folk)
     return render_template("bestill.html")
 
 @app.route("/priser")
 def priser():
     return render_template("prices.html")
+
+
 
 
 

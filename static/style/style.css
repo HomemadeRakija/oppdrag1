@@ -40,7 +40,7 @@ a {
     background-image: url("../images/kfe.jpg");
     background-size: cover;
     background-position: center;
-    filter: blur(4px);
+    /* filter: blur(4px); */
 }
 .home1 p{
     position: relative;
